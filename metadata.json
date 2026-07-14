@@ -1,0 +1,6 @@
+{
+  "name": "Creed Culture GYM",
+  "description": "Mumbai's premium bodybuilding and functional fitness facility, 9,000 sq. ft. of pure iron and elite coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
